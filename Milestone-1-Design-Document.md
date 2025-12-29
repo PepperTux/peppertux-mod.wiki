@@ -9,9 +9,6 @@ The levels that are in PepperTux-Haxe need to be remade, replaced or added to th
 * Deep Snow
 * Icicle Decorations (Half-Added)
 
-# New Tiles (Not needed but would still be good to have)
-Basically every tile planned for future versions of this mod. It'd be nice because then people can create levels using those tiles.
-
 # New Music
 - [x] Cold Day (Made by Vaesea, made for PepperTux) (Will not replace Chipdisko) (Will be used for morning levels too)
 - [x] Arctic Darkness (Made by AnatolyStev, made for PepperTux, not added yet) (Will replace VOC-Dark)
@@ -42,5 +39,3 @@ All of these are made for SuperTux and made by Grumbel unless said otherwise. Th
 <img width="640" height="480" alt="snowicetiles" src="https://github.com/user-attachments/assets/e2903e93-8dd4-465e-ba53-3e971975d887" />
 
 <img width="810" height="625" alt="snowstuff" src="https://github.com/user-attachments/assets/3ec78fed-d2b1-4d79-a72d-1372fed79276" />
-
-<img width="640" height="480" alt="startscreen" src="https://github.com/user-attachments/assets/352fd37b-07df-4db9-9ed9-38c8cd723fc9" />
