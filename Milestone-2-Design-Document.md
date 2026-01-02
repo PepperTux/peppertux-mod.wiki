@@ -5,7 +5,7 @@ The goal of PepperTux Milestone 2 is to add another island to the game, the Fore
 ## Light Forest / Part 1
 After Tux defeats the Yeti in Icy Island, he goes to the Forest Island, hoping Nolok would be there. When he gets to the Forest Island, he meets a Granito who tells him that Nolok has turned part of the forest into the Ghost Forest, and Tux tells the Granito that he can help defeat Nolok.
 
-During the Light Forest part of Forest Island, Tux finds some Granitos, gets through a level where there's water and lightning, and goes through a cave that lasts for one level (despite what the recently-added Ghost Forest transition cutscene has in the beginning, the cave is not the last part of the Light Forest)
+During the Light Forest part of Forest Island, Tux finds some Granitos, gets through a level where there's water and lightning, and goes through a cave that lasts for one level (despite what the recently-added Ghost Forest transition cutscene has in the beginning, the cave is not the last part of the Light Forest, but I thought at the time that I would make it be the last part of the Light Forest)
 
 ## Ghost Forest / Part 2
 After Tux gets through the first part of the forest, he finds what the Granito was talking about, the Ghost Forest. He sees some sleeping Ghost Granitos, trees without leaves, mushrooms and everything seems to be darker, and despite it being morning just a level ago, it's now night. This must be the magic that Nolok could be using, so Tux walks towards the ruins, going through a few levels on the way.
