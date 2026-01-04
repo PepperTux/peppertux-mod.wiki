@@ -25,6 +25,11 @@ Along with the already-existing Forest enemies, there will be some new enemies t
 
 One of the Halloween enemies, Fat Bat, will be used for the Ghost Forest.
 
+# New Tiles
+Along with all the tiles already in the mod, there will be some new tiles too.
+* Forest slopes without grass
+* Wallstone
+
 # Boss
 ## Ghost Tree
 You already know that Ghost Tree is the boss. I'm just putting this here because Ghost Tree has new sprites now made by FilipOK. Those sprites won't be added until this milestone.
