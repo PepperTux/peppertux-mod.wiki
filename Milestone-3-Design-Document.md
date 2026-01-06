@@ -1,0 +1,49 @@
+# Overview
+The goal of Milestone 3 is to add another world, the Tropical Island, to PepperTux.
+
+# Enemies (Both beach and jungle):
+There will be some enemies for both the beach and jungle parts of Tropical Island.
+- Water Droplet (Acts like a skullyhop)
+- Totem Jumpy
+- Flying Totem (It can't be frozen due to being a reskin of Flying Snowball)
+
+# Enemies (Beach)
+There will be some enemies for only the beach parts of Tropical Island.
+- Crab (Acts like a Vicious Ivy / Snowball) (Needs burning + frozen animations)
+- Brab (Acts like a Walking Leaf / Smartball) (Needs burning + frozen animations)
+- Walking Coconut (Acts like a Snail) (Needs burning + frozen animations)
+- Fluffy (Acts like a Bouncing Snowball) (Needs a burning animation, can't be frozen due to being a reskin of Bouncing Snowball)
+
+# Enemies (Jungle)
+There will be some enemies for only the jungle parts of Tropical Island.
+- Gnake (Not based on the "GNU" name, instead it's a combination of "Green" and "Snake") (Acts like a Vicious Ivy / Snowball) (Needs burning + frozen animations)
+- Pursnake (Combination of "Purple" and "Snake") (Acts like a Walking Leaf / Smartball) (Needs burning + frozen animations)
+- Plant (Already made, obviously, however, it will be a reskin of Spiky, instead of being the actual Plant enemy)
+- Tumbleweed (Already made, obviously, however I'm putting this here because it needs a burning animation)
+- Leafman (Acts like a Spiky) (Needs burning + frozen animations)
+
+# Bosses
+There will be 1 boss, that being...
+
+## Master Totem
+Master Totem is a long totem with a candle on its head that creates livefires. You need to climb over the Master Totem to hit a switch causing the totem to be damaged. You need to do this by solving different things, like platforming challenges and puzzles.
+
+# Story
+## Beach (part 1)
+After defeating the Ghost Tree and getting through the last level of the Forest Island, Tux leaves and goes towards the Tropical Island. When he arrives there, he gets through a few levels, like the first (and probably only) underwater level.
+
+## Jungle (part 2)
+After Tux gets through the first part of the Tropical Island (the beach), he gets to the jungle. Here, he has to solve puzzles where he'll have to use rocks, trampolines, and lanterns. There's even planned to be a Ghost House-like level named Haunted House.
+
+## Totem Ruins (part 3)
+After Tux gets through the jungle, he has to use what he learned when he gets to the Totem Ruins, where he'll fight the Master Totem. But first, he needs to get through a level where he uses what he learned.
+
+## Beach 2 (part 4)
+After Tux gets through the Totem Ruins, he leaves the Tropical Island, but not without getting through another level.
+
+# Tiles
+There needs to be new tiles, obviously.
+- [x] Sand
+- [x] Sand Unisolid
+- [x] Palm Tree
+- [x] Jungle (This one is just forest cave tiles)
