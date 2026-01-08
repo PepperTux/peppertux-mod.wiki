@@ -47,3 +47,16 @@ There needs to be new tiles, obviously.
 - [x] Sand Unisolid
 - [x] Palm Tree
 - [x] Jungle (This one is just forest cave tiles)
+
+# Music
+These are some new songs that will be added.
+- [ ] Tropical Worldmap (A song for the tropical island worldmap)
+- [ ] Tropical Morning (A song for morning beach levels)
+- [ ] Warm Evening (A song for evening beach levels)
+- [x] Jungle Dance (A song for jungle levels)
+- [ ] Vicious Jungle (A song for jungle levels 2)
+- [ ] On The Trees (A song for jungle sky levels)
+- [ ] Under The Water (A song for underwater levels)
+- [ ] Totem Ruins (A song for the Totem Ruins level)
+- [ ] Totem Boss (A song for the Master Totem boss)
+- [ ] Beach Theme (A song for the final level of Tropical Island)
