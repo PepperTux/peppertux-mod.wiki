@@ -43,10 +43,12 @@ After Tux gets through the Totem Ruins, he leaves the Tropical Island, but not w
 
 # Tiles
 There needs to be new tiles, obviously.
-- [x] Sand
+- [ ] Sand (There needs to be ceiling slopes!)
 - [x] Sand Unisolid
 - [x] Palm Tree
+- [x] Beach Stone (Brown version of the normal forest stone, although if someone wants to make their own version of it and it's decent, it can be added)
 - [x] Jungle (This one is just forest cave tiles)
+- [x] Jungle Stone (Already made as it's in the SuperTux media repository in the forest tiles folder)
 
 # Music
 These are some new songs that will be added.
