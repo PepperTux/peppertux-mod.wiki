@@ -32,28 +32,53 @@ Master Totem is a long totem with a candle on its head that creates livefires. Y
 ## Beach (part 1)
 After defeating the Ghost Tree and getting through the last level of the Forest Island, Tux leaves and goes towards the Tropical Island. When he arrives there, he gets through a few levels, like the first (and probably only) underwater level.
 
+The last few levels of the beach should take place in the evening, but the first few levels take place in the morning.
+
 ## Jungle (part 2)
 After Tux gets through the first part of the Tropical Island (the beach), he gets to the jungle. Here, he has to solve puzzles where he'll have to use rocks, trampolines, and lanterns. There's even planned to be a Ghost House-like level named Haunted House.
+
+The jungle takes place at night, but would you even be able to tell? There's so many trees and it's so dark in the jungle.
 
 ## Totem Ruins (part 3)
 After Tux gets through the jungle, he has to use what he learned when he gets to the Totem Ruins, where he'll fight the Master Totem. But first, he needs to get through a level where he uses what he learned.
 
+This takes place when the sun is rising.
+
 ## Beach 2 (part 4)
 After Tux gets through the Totem Ruins, he leaves the Tropical Island, but not without getting through another level.
 
+This takes place in the morning.
+
 # Tiles
 There needs to be new tiles, obviously.
-- [ ] Sand (There needs to be ceiling slopes!)
+- [ ] Sand (There needs to be ceiling slopes! Ceiling slopes don't exist right now)
 - [x] Sand Unisolid
 - [x] Palm Tree
 - [x] Beach Stone (Brown version of the normal forest stone, although if someone wants to make their own version of it and it's decent, it can be added)
 - [x] Jungle (This one is just forest cave tiles)
 - [x] Jungle Stone (Already made as it's in the SuperTux media repository in the forest tiles folder)
+- [ ] Flowers
+- [ ] Mud
+- [ ] Volcano
+- [ ] Totem Ruins
+
+# Worldmap Tiles
+There needs to be new worldmap tiles too!
+- [ ] Sand
+- [ ] Palm Tree (no coconut)
+- [ ] Palm Tree (coconut)
+- [ ] Coconut
+- [ ] Rocks
+- [ ] Jungle (Rocks with grass on, may use the 0.6.0 forest worldmap tiles with the grass being darker?)
+- [ ] Jungle trees (May use the 0.6.0 forest tree worldmap tiles?)
+- [ ] Mud
+- [ ] Volcano
+- [x] Ruins (Will use the 0.6.0 ruins castle thing)
 
 # Music
 These are some new songs that will be added.
 - [ ] Tropical Worldmap (A song for the tropical island worldmap)
-- [ ] Tropical Morning (A song for morning beach levels)
+- [x] Tropical Morning (A song for morning beach levels)
 - [ ] Warm Evening (A song for evening beach levels)
 - [ ] Under The Water (A song for underwater levels)
 - [x] Jungle Dance (A song for jungle levels)
